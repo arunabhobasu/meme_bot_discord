@@ -16,9 +16,9 @@ on:
     # GW11: Sat 21 Nov 11:00 UK
     - cron: '28 1 21 11 *'
     # GW12: Fri 27 Nov 18:30 UK
-    - cron: '58 8 27 11 *'
+    - cron: '58 7 27 11 *'
     # GW13: Wed 2 Dec 18:30 UK
-    - cron: '58 8 2 12 *'
+    - cron: '58 7 2 12 *'
     ## fixed
     # GW14: Sat 5 Dec 13:30 UK
     - cron: '58 6 5 12 *'
