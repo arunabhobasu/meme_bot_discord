@@ -22,7 +22,7 @@ on:
     # GW14: Sat 5 Dec 13:30 UK
     - cron: '58 6 5 12 *'
     # GW15: Sat 12 Dec 13:30 UK
-    - cron: '58 2 12 12 *'
+    - cron: '28 2 12 12 *'
     ## fixed
     # GW16: Sat 19 Dec 13:30 UK
     - cron: '58 6 19 12 *'
